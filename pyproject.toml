@@ -1,0 +1,22 @@
+[project]
+name = "rubric-eval"
+version = "0.1.0"
+description = "Rubric-graded LLM evaluation on Inspect AI, with a check of how well an AI judge agrees with human grades."
+requires-python = ">=3.11"
+dependencies = ["inspect-ai>=0.3.200,<0.4", "anthropic"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "PLW1510"]

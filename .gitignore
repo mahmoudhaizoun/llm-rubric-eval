@@ -1,0 +1,8 @@
+__pycache__/
+*.egg-info/
+.venv/
+logs/
+labels/*.csv
+results/*.md
+!labels/.gitkeep
+!results/.gitkeep
