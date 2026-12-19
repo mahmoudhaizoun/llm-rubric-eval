@@ -8,6 +8,9 @@ dependencies = ["inspect-ai>=0.3.200,<0.4", "anthropic"]
 [project.optional-dependencies]
 dev = ["pytest>=8", "ruff>=0.5"]
 
+[project.entry-points.inspect_ai]
+rubric_eval = "rubric_eval.claude_code"
+
 [build-system]
 requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"

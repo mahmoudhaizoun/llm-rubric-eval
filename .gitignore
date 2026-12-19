@@ -3,6 +3,7 @@ __pycache__/
 .venv/
 logs/
 labels/*.csv
+labels/*.html
 results/*.md
 !labels/.gitkeep
 !results/.gitkeep

@@ -49,12 +49,17 @@ make install
 export ANTHROPIC_API_KEY=...
 make eval           # 30 answers and 30 judge calls
 make view           # optional: browse answers and judge reasoning
-make export         # then fill in the human column in labels/to_label.csv
+make export         # writes labels/to_label.csv
+make grade          # builds labels/grade.html, a page for grading with PASS/FAIL buttons
+                    # put the CSV it downloads back at labels/to_label.csv
 make agreement      # writes results/AGREEMENT.md
 ```
 
 Choose the models with `make eval MODEL=anthropic/<model> JUDGE=anthropic/<model>`. For another
 provider, install its package (for example `pip install openai`) and set its API key.
+
+Without an API key, a signed-in Claude Code works too: use `claude-code/<model>` for both
+(see `src/rubric_eval/claude_code.py` for how that differs from the plain API).
 
 `make test` runs the whole pipeline with mock models. It needs no API key.
 
