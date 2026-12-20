@@ -11,8 +11,25 @@ coding, safety and writing. Each prompt has its own rubric. A model answers them
 [Inspect AI](https://inspect.aisi.org.uk/), a judge model grades each answer, and a person grades
 the same answers without seeing the judge's verdicts.
 
-**Status:** the code is written and tested with mock models. No real model has been graded yet,
-so there are no results to report.
+## Results
+
+Claude Haiku 5.5 answered the 30 prompts and Claude Sonnet 5.5 judged the answers, both through a
+signed-in Claude Code. I then graded the same 82 checks without seeing the judge's verdicts.
+
+| | |
+|---|---|
+| Same verdict | 81 of 82 (99%) |
+| Cohen's kappa | 0.85 |
+| Judge passed, I failed | 0 |
+| Judge failed, I passed | 1 |
+
+The one disagreement was on a polite email, for the check "Is about two lines long". I passed it
+and the judge failed it. "About" leaves room for both readings, so I'd tighten that check before
+using it again.
+
+I failed only 3 checks and the judge failed 4. With so few failures, one different verdict would
+move kappa a lot, and this run says little about how well the judge catches bad answers. The next
+step is a set with more weak answers in it.
 
 ## How grading works
 
