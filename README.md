@@ -23,13 +23,12 @@ signed-in Claude Code. I then graded the same 82 checks without seeing the judge
 | Judge passed, I failed | 0 |
 | Judge failed, I passed | 1 |
 
-The one disagreement was on a polite email, for the check "Is about two lines long". I passed it
-and the judge failed it. "About" leaves room for both readings, so I'd tighten that check before
-using it again.
+We disagreed once, on whether a polite email "Is about two lines long". I passed it and the judge
+failed it. "About" is vague enough to allow both, so I'd reword that check before using it again.
 
-I failed only 3 checks and the judge failed 4. With so few failures, one different verdict would
-move kappa a lot, and this run says little about how well the judge catches bad answers. The next
-step is a set with more weak answers in it.
+I only failed 3 checks, and the judge failed 4. That's too few to say much about how well the judge
+catches bad answers, and one different verdict would move kappa a lot. Next I'd use a set with more
+weak answers in it.
 
 ## How grading works
 
